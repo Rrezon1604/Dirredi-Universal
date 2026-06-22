@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIRREDI UNIVERSAL - KONTAKT</title>
+    <link rel="icon" type="image/png" sizes="96x96" href="../images/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="../leistungen/leistungen.css">
+    <link rel="stylesheet" href="kontakt.css">
+</head>
+
+<body>
+    <a href="https://wa.me/4915567328646" target="_blank" class="whatsapp-float">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../images/Dirredi_logo.png" alt="Universal Logo" class="logo-img">
+                <div class="logo-text">
+                    <span>DIRREDI</span>
+                    <h1>UNIVERSAL</h1>
+                </div>
+            </div>
+
+            <nav id="navbar">
+                <ul>
+                    <li><a href="../index.html">Startseite</a></li>
+                    <li><a href="../leistungen/leistungen.html">Leistungen</a></li>
+                    <li><a href="../projektgalerie/referenzen.html">Referenzen</a></li>
+                    <li><a href="../uns/über_uns.html">Über uns</a></li>
+                    <li><a href="kontakt.html" class="active">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <a href="../kontakt/kontakt.html"><button class="header-btn">Angebot anfordern</button></a>
+
+            <div class="menu-toggle" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>KONTAKTIEREN SIE UNS</h1>
+            <div class="breadcrumbs">
+                <a href="../index.html">Startseite</a> <i class="ri-arrow-right-s-line"></i> <span
+                    class="active-crumb">Kontakt</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <span class="sub-title">WEITERE INFORMATIONEN</span>
+                <h2>BESUCHEN SIE UNS ODER RUFEN SIE UNS AN</h2>
+                <p class="info-desc">Haben Sie ein Projekt im Kopf oder wünschen Sie eine kostenlose Beratung?
+                    Kontaktieren Sie uns über das Formular oder besuchen Sie uns.</p>
+
+                <div class="info-details-list">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="ri-map-pin-2-line"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>UNSER STANDORT</h3>
+                            <p>Hermann-Ehlers-Straße 48, 72762 Reutlingen, Germany</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="ri-phone-line"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>TELEFONNUMMER</h3>
+                            <p>+49 15567 328646</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="ri-mail-send-line"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>E-MAIL-ADRESSE</h3>
+                            <p>info@dirrediuniversal.de</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="ri-time-line"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>ÖFFNUNGSZEITEN</h3>
+                            <p>Montag - Freitag: 9 AM - 6 PM</p>
+                            <p>Samstag: 8 AM - 12 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <span class="sub-title">NACHRICHT ABSENDEN</span>
+                <h2>SENDEN SIE UNS DIREKT EINE NACHRICHT</h2>
+
+                <form id="contactForm" class="contact-form">
+
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="IHR VOR- UND NACHNAME *" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="E-MAIL-ADRESSE *" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="BETREFF / THEMA">
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="IHRE NACHRICHT HIER..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        NACHRICHT ABSENDEN
+                        <i class="ri-send-plane-fill"></i>
+                    </button>
+
+                </form>
+                <div id="formResponse" class="form-response"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="map-section">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2639.467472659089!2d9.191636177119046!3d48.50493642557434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4799e3a6a978f809%3A0x6b45391ed2b3ef30!2sHermann-Ehlers-Stra%C3%9Fe%2048%2C%2072762%20Reutlingen%2C%20Germany!5e0!3m2!1sen!2s!4v1718985600000!5m2!1sen!2s"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-left">
+                <div class="cta-phone-icon">
+                    <i class="ri-phone-fill"></i>
+                </div>
+                <div class="cta-text">
+                    <h4>SIE BENÖTIGEN EIN ANGEBOT?</h4>
+                    <p>Kontaktieren Sie uns und erhalten Sie ein kostenloses Angebot nach Ihren Wünschen.</p>
+                </div>
+            </div>
+            <div class="cta-buttons">
+                <a href="kontakt.html" class="btn-gold-filled">ANGEBOT ANFORDERN</a>
+                <a href="kontakt.html" class="btn-outline">KONTAKTIEREN SIE UNS</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+
+
+        <div class="footer-links">
+
+            <a href="../impressum/impressum.html">
+                Impressum
+            </a>
+
+
+            <a href="../datenschutz/datenchutz.html">
+                Datenschutz
+            </a>
+
+            <p>
+                © 2026 DIRREDI UNIVERSAL. Alle Rechte vorbehalten.
+            </p>
+
+
+        </div>
+
+
+    </footer>
+
+    <script src="kontakt.js"></script>
+</body>
+
+</html>
